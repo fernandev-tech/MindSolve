@@ -1,0 +1,93 @@
+:root {
+    /* Colors */
+    --color-background: #111827;
+    --color-surface: #1c2336;
+    --color-surface-elevated: #29334b;
+
+    --color-primary: #8170f5;
+    --color-accent: #a99bff;
+
+    --color-text: #e6eaf2;
+    --color-text-muted: #98a2b8;
+
+    --color-border: #303a50;
+
+    --color-success: #35c98a;
+    --color-error: #f07178;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+.container {
+    /*flex----------------*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 100vh;
+
+    /*Largura----------*/
+    width: 100%;
+    max-width: 480px;
+    margin-inline: auto;
+}
+
+.welcome-card {
+    background-color: var(--color-surface);
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid var(--color-border);
+    /*flexbox--------------*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    /*largura---------------*/
+    width: 100%;
+    /*impedi o card de ocupar muito espaço no container*/
+}
+
+.welcome-card span {
+    color: var(--color-primary);
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.welcome-card h1 {
+    font-size: 2rem;
+}
+
+.welcome-card p {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#start-btn {
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+#start-btn:hover {
+    background-color: var(--color-accent);
+}
