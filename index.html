@@ -30,11 +30,44 @@
 
         <!-- Quiz Screen -->
         <section id="quiz-screen" hidden>
-            <!-- Quiz content will be added later -->
+            <div class="container">
+
+                <div class="quiz-card">
+                    <h2>Pergunta 1</h2>
+
+                    <p>Qual é a capital de Angola?</p>
+
+                    <div class="answer-options">
+                        <button>Luanda</button>
+                        <button>Benguela</button>
+                        <button>Huambo</button>
+                        <button>Lubango</button>
+                    </div>
+                    <!-- Confirm Answer -->
+                    <button id="confirm-btn" disabled>
+                        Confirmar resposta
+                    </button>
+                    <!-- Feedback -->
+                    <div id="feedback" hidden></div>
+
+                    <!-- Question Navigation -->
+                    <div class="question-navigation">
+                        <button id="prev-btn" disabled>
+                            Voltar
+                        </button>
+
+                        <button id="next-btn" disabled>
+                            Próximo 
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
         </section>
     </main>
 
-    <script type="module" src="./js/main.js"></script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>

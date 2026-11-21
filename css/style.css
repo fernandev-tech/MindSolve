@@ -91,3 +91,116 @@ body {
 #start-btn:hover {
     background-color: var(--color-accent);
 }
+
+/*------------------------------------------------*/
+/*Quiz page--------------------------------------*/
+.quiz-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background-color: var(--color-surface);
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid var(--color-border);
+
+    width: 100%;
+    max-width: 480px;
+}
+
+.answer-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.answer-options button {
+    display: flex;
+    align-items: center;
+
+    background-color: var(--color-surface-elevated);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+
+    padding: 16px;
+    min-height: 54px;
+    /*Garante uma altura mínima confortável para clicar, inclusive no telemóvel.*/
+
+    font-size: 1rem;
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.answer-options button:hover {
+    background-color: var(--color-surface);
+    border-color: var(--color-primary);
+}
+
+/* Confirm Answer */
+#confirm-btn {
+    background-color: var(--color-primary);
+    color: var(--color-text);
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#confirm-btn:hover:not(:disabled) {
+    background-color: var(--color-accent);
+}
+
+#confirm-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* Feedback */
+#feedback {
+    padding: 14px;
+    border-radius: 10px;
+}
+
+/* Question Navigation */
+.question-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.question-navigation button {
+    background-color: var(--color-surface-elevated);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+
+    padding: 12px 16px;
+    font-size: 0.95rem;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.question-navigation button:hover:not(:disabled) {
+    border-color: var(--color-primary);
+}
+
+.question-navigation button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
