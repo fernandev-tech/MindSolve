@@ -33,31 +33,30 @@
             <div class="container">
 
                 <div class="quiz-card">
-                    <h2>Pergunta 1</h2>
+                    <h2 id="question-number">Pergunta 1</h2>
 
-                    <p>Qual é a capital de Angola?</p>
+                    <p id="question-text"></p>
 
                     <div class="answer-options">
-                        <button>Luanda</button>
-                        <button>Benguela</button>
-                        <button>Huambo</button>
-                        <button>Lubango</button>
+
                     </div>
+
                     <!-- Confirm Answer -->
                     <button id="confirm-btn" disabled>
                         Confirmar resposta
                     </button>
+
                     <!-- Feedback -->
                     <div id="feedback" hidden></div>
 
                     <!-- Question Navigation -->
                     <div class="question-navigation">
                         <button id="prev-btn" disabled>
-                            Voltar
+                            ← Voltar
                         </button>
 
                         <button id="next-btn" disabled>
-                            Próximo 
+                            Próximo →
                         </button>
                     </div>
 
@@ -67,6 +66,7 @@
         </section>
     </main>
 
+    <script src="js/questions.js"></script>
     <script src="js/main.js"></script>
 </body>
 

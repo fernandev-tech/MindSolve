@@ -3,7 +3,23 @@ const startBtn = document.querySelector("#start-btn");
 const welcomeScreen = document.querySelector("#welcome-screen");
 const quizScreen = document.querySelector("#quiz-screen");
 
-// Start quiz
+const questionNumber = document.querySelector("#question-number");
+const questionText = document.querySelector("#question-text");
+const answerOptions = document.querySelector(".answer-options")
+
+
+const currentQuestion = questions[0];
+
+questionText.textContent = currentQuestion.question;// Start quiz
+
+
+currentQuestion.options.map(item => {
+    const optionBtn = document.createElement("button")
+    optionBtn.textContent = item
+    answerOptions.appendChild(optionBtn)
+})
+
+// Configurações da página
 startBtn.addEventListener("click", () => {
     window.location.hash = "quiz";
 });
