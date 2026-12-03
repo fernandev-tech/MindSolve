@@ -142,6 +142,10 @@ body {
     border-color: var(--color-primary);
 }
 
+.selected{
+    background-color: red;
+}
+
 /* Confirm Answer */
 #confirm-btn {
     background-color: var(--color-primary);

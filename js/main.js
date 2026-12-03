@@ -1,39 +1,17 @@
-const startBtn = document.querySelector("#start-btn");
+const questionNumber = document.querySelector("#question-number")
+const questionText = document.querySelector("#question-text")
+const answerOptions = document.querySelector("#answer-options")
 
-const welcomeScreen = document.querySelector("#welcome-screen");
-const quizScreen = document.querySelector("#quiz-screen");
+/* Apresentar o ídice de perguntas e o texto da pergunta atual*/
+let currentQuestionIndex = 0
+let currentQuestion = questions[0]
 
-const questionNumber = document.querySelector("#question-number");
-const questionText = document.querySelector("#question-text");
-const answerOptions = document.querySelector(".answer-options")
+questionNumber.textContent = `Pergunta ${currentQuestionIndex + 1}`
+questionText.textContent = currentQuestion.question
 
-
-const currentQuestion = questions[0];
-
-questionText.textContent = currentQuestion.question;// Start quiz
-
-
-currentQuestion.options.map(item => {
+/* Percorrer e apresentar as opções de pergunta */
+currentQuestion.options.forEach(option => {
     const optionBtn = document.createElement("button")
-    optionBtn.textContent = item
+    optionBtn.textContent = option
     answerOptions.appendChild(optionBtn)
 })
-
-// Configurações da página
-startBtn.addEventListener("click", () => {
-    window.location.hash = "quiz";
-});
-
-// Control screen visibility
-function showScreen() {
-    const isQuiz = window.location.hash === "#quiz";
-
-    welcomeScreen.hidden = isQuiz;
-    quizScreen.hidden = !isQuiz;
-}
-
-// Detect URL changes
-window.addEventListener("hashchange", showScreen);
-
-// Check screen when page loads
-showScreen();
