@@ -142,9 +142,22 @@ body {
     border-color: var(--color-primary);
 }
 
-.selected{
-    background-color: red;
+/*Classe que aparece quando o botão é selecionado*/
+.answer-options button.selected {
+    background-color: var(--color-primary);
+    border-color: var(--color-accent);
 }
+
+/*Classe que aparece quando a resposta certa é confirmada*/
+.answer-options button.correct-answer {
+    background-color: var(--color-success);
+}
+
+/*Classe que aparece quando a resposta errada é confirmada*/
+.answer-options button.uncorrect-answer {
+    background-color: var(--color-error);
+}
+
 
 /* Confirm Answer */
 #confirm-btn {
@@ -175,6 +188,7 @@ body {
 #feedback {
     padding: 14px;
     border-radius: 10px;
+    text-align: center;
 }
 
 /* Question Navigation */
@@ -197,7 +211,7 @@ body {
 
     cursor: pointer;
     transition: background-color 0.2s ease,
-                border-color 0.2s ease;
+        border-color 0.2s ease;
 }
 
 .question-navigation button:hover:not(:disabled) {
