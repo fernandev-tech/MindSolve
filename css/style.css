@@ -239,3 +239,10 @@ body {
     opacity: 0.4;
     cursor: not-allowed;
 }
+
+.correct-answer{
+    background-color: var(--color-success);
+}
+.incorrect-answer{
+    background-color: var(--color-error);
+}

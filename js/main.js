@@ -60,8 +60,8 @@ confirmBtn.addEventListener("click", () => {
         // Feedback
         feedbackMessage.hidden = false
         feedbackMessage.classList.add("correct-answer")
-        feedbackText.textContent = "Resposta correta"
-
+        feedbackTitle.textContent = "Resposta correta"
+        feedbackText.textContent = "Excelente! Continua assim. Estás no caminho certo!"
     } else {
         selectedOption.classList.add("incorrect-answer")
         confirmBtn.textContent = "Resposta confirmada"
@@ -71,9 +71,11 @@ confirmBtn.addEventListener("click", () => {
                 button.classList.add("correct-answer")
             }
         })
-
+        //--------Feedback---------------------------------------
+        feedbackMessage.hidden = false
         feedbackMessage.classList.add("incorrect-answer")
-        feedbackText.textContent = "Resposta incorreta"
+        feedbackTitle.textContent = "Resposta incorreta"
+        feedbackText.textContent = `A resposta correta era ${currentQuestion.correctAnswer}. Não desistas, continua a aprender!`
     }
 
     optionButtons.forEach(button => {
