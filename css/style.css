@@ -240,9 +240,143 @@ body {
     cursor: not-allowed;
 }
 
-.correct-answer{
+.correct-answer {
     background-color: var(--color-success);
 }
-.incorrect-answer{
+
+.incorrect-answer {
     background-color: var(--color-error);
+}
+
+/* ================================
+   RESULTS SCREEN
+================================ */
+
+.results-card {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 40px 32px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.results-card h2 {
+    color: var(--color-text);
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+.results-card>p {
+    color: var(--color-text-muted);
+    line-height: 1.6;
+}
+
+/* Score */
+.score {
+    margin: 32px 0;
+    padding: 25px;
+    background: var(--color-surface-elevated);
+    border-radius: 16px;
+}
+
+.score span {
+    display: block;
+    color: var(--color-accent);
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+.score p {
+    margin-top: 8px;
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* Results Summary */
+.results-summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.results-summary p {
+    padding: 18px 12px;
+    background: var(--color-surface-elevated);
+    border-radius: 12px;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+#correct-count {
+    display: block;
+    margin-top: 8px;
+    color: var(--color-success);
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+#incorrect-count {
+    display: block;
+    margin-top: 8px;
+    color: var(--color-error);
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+/* Results Message */
+#results-message {
+    margin: 25px 0;
+    color: var(--color-accent);
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* Restart Button */
+#restart-btn {
+    width: 100%;
+    padding: 14px 20px;
+    background: var(--color-primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+#restart-btn:hover {
+    background: var(--color-accent);
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .results-card {
+        padding: 28px 20px;
+    }
+
+    .results-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .score span {
+        font-size: 2.8rem;
+    }
+
+    .results-summary {
+        gap: 10px;
+    }
+
+    .results-summary p {
+        padding: 15px 8px;
+        font-size: 0.8rem;
+    }
 }

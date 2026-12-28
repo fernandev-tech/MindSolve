@@ -22,6 +22,10 @@ Vou querer mudar a propriedade question. Em vez de guardar texto da resposta cer
 
 Não sei como mas pretendo adicionar som durante as interações do sistema. AO clicar, ao selecionar opções
 
-## Hospedagem e responsividade mobiles
+## Hospedagem e responsividade mobiles´
 
 Depois de conseguir fazer sair de pergunta 1 para dois de forma automática, aplicar responsividade e depois hospedar e ver como fica no telemóvel.
+
+## Perguntas com v e f
+
+Possívelemente poderei incluir perguntas com verdadeiro ou falso
