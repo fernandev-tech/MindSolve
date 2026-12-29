@@ -1,0 +1,160 @@
+/* =====================================
+   TABLETS E ECRÃS INTERMÉDIOS
+   Até 768px
+===================================== */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 100%;
+        max-width: 600px;
+        padding: 24px 20px;
+    }
+
+}
+
+/* =====================================
+   TELEMÓVEIS
+   Até 480px
+===================================== */
+
+@media (max-width: 480px) {
+
+    /* Layout geral */
+    .container {
+        padding: 20px 16px;
+        gap: 16px;
+    }
+
+    /* Welcome Screen */
+    .welcome-card {
+        padding: 28px 20px;
+        gap: 16px;
+    }
+
+    .welcome-card span {
+        font-size: 2.5rem;
+    }
+
+    .welcome-card h1 {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    /* Quiz Screen */
+    .quiz-card {
+        padding: 24px 20px;
+        gap: 16px;
+    }
+
+    #question-text {
+        font-size: 1.1rem;
+        line-height: 1.5;
+    }
+
+    .answer-options button {
+        padding: 14px;
+        min-height: 54px;
+    }
+
+    #confirm-btn {
+        width: 100%;
+    }
+
+    /* Question Navigation */
+    .question-navigation {
+         display: flex;
+        justify-content: space-between;
+        gap: 4rem;
+    }
+    .question-navigation button {
+       
+        flex: 1;
+        padding: 12px 8px;
+        font-size: 0.85rem;
+    }
+
+    /* Feedback */
+    #feedback {
+        padding: 12px;
+        line-height: 1.5;
+    }
+
+    /* Results Screen */
+    .results-card {
+        padding: 28px 20px;
+    }
+
+    .results-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .score {
+        margin: 24px 0;
+        padding: 22px;
+    }
+
+    .score span {
+        font-size: 2.8rem;
+    }
+
+    .results-summary {
+        gap: 10px;
+    }
+
+    .results-summary p {
+        padding: 15px 8px;
+        font-size: 0.8rem;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive */
+@media (max-width: 480px) {
+    .results-card {
+        padding: 28px 20px;
+    }
+
+    .results-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .score span {
+        font-size: 2.8rem;
+    }
+
+    .results-summary {
+        gap: 10px;
+    }
+
+    .results-summary p {
+        padding: 15px 8px;
+        font-size: 0.8rem;
+    }
+}
