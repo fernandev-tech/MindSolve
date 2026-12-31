@@ -184,13 +184,6 @@ body {
     cursor: not-allowed;
 }
 
-/* Feedback */
-#feedback {
-    padding: 14px;
-    border-radius: 10px;
-    text-align: center;
-}
-
 /* Question Navigation */
 .question-navigation {
     display: flex;

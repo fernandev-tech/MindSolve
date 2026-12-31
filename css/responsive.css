@@ -74,12 +74,6 @@
         font-size: 0.85rem;
     }
 
-    /* Feedback */
-    #feedback {
-        padding: 12px;
-        line-height: 1.5;
-    }
-
     /* Results Screen */
     .results-card {
         padding: 28px 20px;

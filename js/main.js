@@ -1,10 +1,9 @@
+
 const questionNumber = document.querySelector("#question-number")
 const questionText = document.querySelector("#question-text")
 const answerOptions = document.querySelector("#answer-options")
 const confirmBtn = document.querySelector("#confirm-btn")
-const feedbackMessage = document.querySelector("#feedback")
-const feedbackTitle = document.querySelector("#feedback-title")
-const feedbackText = document.querySelector("#feedback-message")
+
 const nextBtn = document.querySelector("#next-btn")
 
 /* Apresentar o índice de perguntas e o texto da pergunta atual*/
@@ -66,11 +65,6 @@ confirmBtn.addEventListener("click", () => {
         selectedOption.classList.add("correct-answer")
         confirmBtn.textContent = "Resposta confirmada"
 
-        // Feedback
-        feedbackMessage.hidden = false
-        feedbackMessage.classList.add("correct-answer")
-        feedbackTitle.textContent = "Resposta correta"
-        feedbackText.textContent = "Excelente! Continua assim. Estás no caminho certo!"
     } else {
         selectedOption.classList.add("incorrect-answer")
         confirmBtn.textContent = "Resposta confirmada"
@@ -80,13 +74,6 @@ confirmBtn.addEventListener("click", () => {
                 button.classList.add("correct-answer")
             }
         })
-
-        //--------Feedback---------------------------------------
-        feedbackMessage.hidden = false
-        feedbackMessage.classList.add("incorrect-answer")
-        feedbackTitle.textContent = "Resposta incorreta"
-        feedbackText.textContent = `A resposta correta era ${currentQuestion.correctAnswer}. Não desistas, continua a aprender!`
-
     }
 
     userAnswers[currentQuestionIndex] = selectedOption.textContent
@@ -103,9 +90,7 @@ confirmBtn.addEventListener("click", () => {
 
 //Função para reinicializar o estado da interface para a próxima pergunta.
 function resetQuestionState() {
-    feedbackMessage.hidden = true
-    feedbackMessage.classList.remove("correct-answer")
-    feedbackMessage.classList.remove("incorrect-answer")
+
     selectedOption = null
     confirmBtn.textContent = "Confirmar Resposta"
     confirmBtn.disabled = true
@@ -176,4 +161,3 @@ nextBtn.addEventListener("click", () => {
         calculateScore()
     }
 })
-
